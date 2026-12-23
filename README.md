@@ -24,15 +24,19 @@ can perform myself.
 
 Try the [two-note exercise](SOURCE-CHECK.md) with the fictional production notes supplied here. Can your project tell which version is current, and which detail nobody has confirmed?
 
-## Three free examples from APC
+## Three free projects to try with Lilith
 
-| Project | A first question to try |
-| --- | --- |
-| [Mathematics tutor](https://aiprojectcreator.com/muestras/matematicas/en) | Which step in my work on fractions shows where I got stuck? |
-| [English teacher](https://aiprojectcreator.com/muestras/ingles/en) | Can we practise introducing myself in a job interview and review one mistake at a time? |
-| [Building services and BIM coordination](https://aiprojectcreator.com/muestras/instalaciones-bim/en) | What information is missing before we can review this duct crossing? |
+Choose a subject. Each guide includes a short exercise, a worked example and a way to check the answer. **Las tres guías incluyen una actividad en español.**
 
-The downloads are free. APC designs these projects for ChatGPT Pro or plans with equivalent or more advanced features.
+| Project on APC | What can you do with it? | Practice guide · EN / ES |
+| --- | --- | --- |
+| [Mathematics tutor](https://aiprojectcreator.com/muestras/matematicas/en) | Spot the step where a fraction went wrong. Adapt your exercises and exam practice to your level, from arithmetic to calculus. | [Draw five sixths](MATH-TUTOR.md) |
+| [English teacher](https://aiprojectcreator.com/muestras/ingles/en) | Rehearse a job interview, correct one answer and retry. Study from beginner level to C1 with 44 units and 179 audio tracks. | [Try a mock interview](ENGLISH-PRACTICE.md) |
+| [Building services and BIM coordination](https://aiprojectcreator.com/muestras/instalaciones-bim/en) | Follow a duct through an eight-storey office. Compare a 2D plan with a section and a 3D model to review possible clashes. | [Check an 80 mm gap](BIM-COORDINATION.md) |
+
+**Descargas en APC** · [Matemáticas](https://aiprojectcreator.com/muestras/matematicas/es) · [Inglés](https://aiprojectcreator.com/muestras/ingles/es) · [Instalaciones y BIM](https://aiprojectcreator.com/muestras/instalaciones-bim/es)
+
+The downloads are free. APC designs these projects for ChatGPT Pro or plans with equivalent or more advanced features. Your subscription is separate. The BIM example is for study and requires professional review for real projects.
 
 ## How we work
 
